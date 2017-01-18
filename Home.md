@@ -1,1 +1,1 @@
-Welcome to the MarkBind-CLI wiki!
+MarkBind enhance markdown and html documents with `include` features that allows you to compose website from document fragments at ease. In addition, useful HTML customized components are provided to help you create interactive website with as single tag like `<panel>` and `<tooltip>`.
