@@ -1,6 +1,6 @@
 Develop a site with MarkBind
 ====
-This page explain the basic command you need to know to develop a site with MarkBind.
+This page explains the basic command you need to know to develop a site with MarkBind.
 
 ## Init a site with MarkBind
 MarkBind can setup a boilerplate site in the current directory:
