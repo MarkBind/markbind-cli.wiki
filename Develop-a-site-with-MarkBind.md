@@ -28,9 +28,10 @@ By default, MarkBind will generate the site to the folder named `_site` in the c
 Let's take a look at this newly created `site.json`:
 ```
 {
-  "pages": {
-    "index.md": "Hello World"
-  },
+  "pages": [{
+    "src": "index.md",
+    "title": "Hello World"
+  }],
   "ignore": [
     "_site/*"
   ]
@@ -39,5 +40,5 @@ Let's take a look at this newly created `site.json`:
 
 | Variable | Description |
 |----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| pages | The keys of the pages object tells MarkBind all the source files that needs to be rendered. The corresponding value is the title of the generated web page for the source files. |
+| pages | An array of the pages config tells MarkBind all the source files that needs to be rendered. The `src` is the page to be rendered; `title` is the page title for the generated web page. |
 | ignore | Files to be ignored when building the website. By default, MarkBind will copy all the assets into the output folder. The ignore pattern follows the pattern used in [`.gitignore`](https://git-scm.com/docs/gitignore#_pattern_format) |
