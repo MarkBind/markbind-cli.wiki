@@ -17,12 +17,22 @@ $ markbind serve
 
 MarkBind will generate the site in a folder named `_site` in the current directory. Live reload is enabled to regenerate the site for changes, so you could see the immediate rendering result after you modify the source files.
 
+| Options | Description |
+|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `-p`, `--port <port>` | The port used for serving your website. |
+| `-b`, `--baseUrl <baseUrl>` | The base url when serving your website. (see `site.json` section below) |
+| --no-open | Don't open browser automatically. |
+
+
 ## Build the static site
 ```
 $ markbind build
 ```
 
-By default, MarkBind will generate the site to the folder named `_site` in the current directory, with current directory as the root directory. You can change them using `$ markbind ./rootFolder ./outputFolder`.
+By default, MarkBind will generate the site to the folder named `_site` in the current directory, with current directory as the root directory. You can change them using 
+```
+$ markbind build ./rootFolder ./outputFolder
+```
 
 ### site.json
 Let's take a look at this newly created `site.json`:
