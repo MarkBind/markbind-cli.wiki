@@ -15,7 +15,7 @@
     <include src="../index.html" />
   ```
 
-2. Use `<segment>` if you wish to create a reusable content fragments inside a file (that could be included from other file).
+2. Use `<segment>` if you wish to create a reusable content fragments inside a file (that could be included from other file). Or, create any element with an `id` attribute would also work.
 
   ```
      <seg id="segment1">
@@ -23,7 +23,7 @@
      </seg>
   ```
   
-  And use `include` tag to include it, specifying the segment id with `#`.
+  And use `include` tag to include it, specifying the segment (element) id with `#`.
   ```
     <include src="path/to/file#segment1"/>
   ```
