@@ -33,6 +33,15 @@ By default, MarkBind will generate the site to the folder named `_site` in the c
 $ markbind build ./rootFolder ./outputFolder
 ```
 
+## Deploy the generated site
+```
+$ markbind deploy
+```
+
+By default, it will try to push everything in the generated site (default dir: `_site`) to the `gh-pages` branch of the current git working directory's remote repo.
+
+Please check more details of deployment at [[deployment sections|Github-Pages-Deployment]].
+
 ### site.json
 Let's take a look at this newly created `site.json`:
 ```
