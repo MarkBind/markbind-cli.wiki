@@ -1,3 +1,5 @@
-MarkBind enhance markdown and html documents with `include` features that allows you to compose website from document fragments at ease. In addition, useful HTML customized components are provided to help you create interactive website with as single tag like `<panel>` and `<tooltip>`.
+MarkBind enhance markdown and html documents with extra features that allow you to compose content-extensive website from document fragments at ease. 
+
+MarkBind provide many useful markups (customized HTML tags) to help you create complex and interactive components with simple tags such as `<panel>` and `<popover>`.
 
 The reference for all supported customized elements could be found at [VueStrap modified by MarkBind](https://markbind.github.io/vue-strap/).
