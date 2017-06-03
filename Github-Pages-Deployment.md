@@ -19,7 +19,7 @@ and wait it to finish deploying.
 
 After deployment, your will be able to view your site online at http://*username*.github.io/*repository*.
 
-**Note:** Don't forget to set the `baseUrl` setting in the `site.json` otherwise your deployed website may have issue with link navigation.
+**Note:** Don't forget to set the `baseUrl` setting in the `site.json` otherwise your deployed website may have issue with link navigation. In the above deployment example, you should set your `baseUrl` to "/*repository*".
 
 ### Deployment config in `site.json`
 
