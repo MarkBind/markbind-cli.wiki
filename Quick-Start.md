@@ -40,7 +40,7 @@ If you wish to create the site into a new directory, you can do so by running `m
 
 After running `init`, two files will be created for you: `index.md` and `site.json`. `index.md` is where you can start writing your contents (and will be rendered as `index.html` later), and `site.json` is the configuration file used for MarkBind to build your website correctly. **A valid `site.json` file is required to build a MarkBind-driven site**.
 
-You may refer to the [config]() for more details.
+You may refer to the [[site configuration doc | Site-Configuration]] for more details about how you can configure the `site.json`.
 
 ### Preview and serve your site using:
 After authoring your contents, you can run
