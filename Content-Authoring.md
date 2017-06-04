@@ -63,18 +63,18 @@ In addition, it supports:
 
 ### Use Components
 
-	To use an component, just type the correspond markup in your file. For example, to create a Panel, you just need to write:
+To use an component, just type the correspond markup in your file. For example, to create a Panel, you just need to write:
 	
-	```
-	<panel header="Click to expand" type="seamless">
-  		Panel Content.
-  	</panel>
-	```
+```
+<panel header="Click to expand" type="seamless">
+	Panel Content.
+</panel>
+```
 	
-	For a list of supported components, refer to the component [doc](https://markbind.github.io/vue-strap/).
+For a list of supported components, refer to the component [doc](https://markbind.github.io/vue-strap/).
 
 ### Include Contents
 
-	Being able to include different markdown file into the current context is another feauture of *MarkBind*. You can create a complex document from different content fragments by including them.
+Being able to include different markdown file into the current context is another feauture of *MarkBind*. You can create a complex document from different content fragments by including them.
 	
-	For detailed guide on using `<include>` tag for including contents, read the doc [[here|Including-contents]].
+For detailed guide on using `<include>` tag for including contents, read the doc [[here|Including-contents]]
