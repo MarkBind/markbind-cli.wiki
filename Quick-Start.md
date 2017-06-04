@@ -28,6 +28,8 @@ to ensure `MarkBind` is successfully installed on your system.
 
 ![](http://i.imgur.com/UPtYiUv.png)
 
+You can add the help flag (`--help`) to any command to show the help screen.
+
 ## Start Site Development
 ### Create a new site with MarkBind
 MarkBind can setup a boilerplate site in the current directory:
@@ -58,6 +60,11 @@ MarkBind will generate the site in a folder named `_site` in the current directo
 
 Live reload is enabled to regenerate the site for changes, so you could see the immediate rendering result after you modify the source files.
 
+| Options | Description |
+|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `-p`, `--port <port>` | The port used for serving your website. |
+| --no-open | Don't open browser automatically. |
+
 
 ### Build the static site
 
@@ -84,5 +91,7 @@ $ markbind deploy
 ```
 
 By default, it will try to push everything in the generated site (default dir: `_site`) to the `gh-pages` branch of the current git working directory's remote repo.
+
+There are also two useful commands, *include* and *render* that could help you handle ad-hoc including/rendering work. You may also use it for debug purpose as well. [[Doc|Command:-include-and-render]].
 
 More details of deployment setting could be found in [[deployment page|Github-Pages-Deployment]].
