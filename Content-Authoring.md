@@ -1,5 +1,3 @@
-# Content Authoring
-
 1. Supported Markdown Syntax
 
 	MarkBind support the standard Markdown syntax. Read the [guide](https://guides.github.com/features/mastering-markdown/).
