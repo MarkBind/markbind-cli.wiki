@@ -1,4 +1,4 @@
-### General writing guide.
+### General writing guide
 *MarkBind* allows you to mix HTML with Markdown code. Be sure to use new line to separate Markdown from HTML elements.
 e.g.
 
@@ -20,8 +20,8 @@ use:
 </Panel>
 ```
 
-### Topics
-1. Supported Markdown Syntax
+
+### Supported Markdown Syntax
 
 	MarkBind support the standard Markdown syntax. Read the [guide](https://guides.github.com/features/mastering-markdown/).
 	
@@ -53,7 +53,7 @@ use:
 	  - (X) Option 2 (selected)
 	  ```
 
-2. Use Components
+### Use Components
 
 	To use an component, just type the correspond markup in your file. For example, to create a Panel, you just need to write:
 	
@@ -65,7 +65,7 @@ use:
 	
 	For a list of supported components, refer to the component [doc](https://markbind.github.io/vue-strap/).
 
-3. Include Contents
+### Include Contents
 
 	Being able to include different markdown file into the current context is another feauture of *MarkBind*. You can create a complex document from different content fragments by including them.
 	
