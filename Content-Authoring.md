@@ -20,6 +20,7 @@ use:
 </Panel>
 ```
 
+Use `{{baseUrl}}` for absolute path reference of images and resource files so that the path could be handled correctly when deployed. The `{{baseUrl}}` is parsed from the project root (where `site.json` located).
 
 ### Supported Markdown Syntax
 
