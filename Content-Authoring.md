@@ -25,33 +25,41 @@ use:
 
 	MarkBind support the standard Markdown syntax. Read the [guide](https://guides.github.com/features/mastering-markdown/).
 	
-	In addition, it supports:
+In addition, it supports:
 	
-	* [Tables](https://help.github.com/articles/organizing-information-with-tables/)(GFM)
-	* [Strikethrough](https://help.github.com/articles/basic-writing-and-formatting-syntax/#styling-text)(GFM)
-	* [Emoji](https://www.webpagefx.com/tools/emoji-cheat-sheet/) shortcut is supported.
-      
-      `:EMOJICODE:`
+* [Tables](https://help.github.com/articles/organizing-information-with-tables/)(GFM)
+* [Strikethrough](https://help.github.com/articles/basic-writing-and-formatting-syntax/#styling-text)(GFM)
+* [Emoji](https://www.webpagefx.com/tools/emoji-cheat-sheet/) shortcut is supported.
+  
+  `:EMOJICODE:`. For example, `:smile:` will be rendered as :smile:.
 	
-	* [Task List](https://help.github.com/articles/basic-writing-and-formatting-syntax/#task-lists)
-	* Text Hightlight using `<mark>`
-	  
-	  `==Highlight Text==` => `<mark>Highlight Text</mark>`
-	  
-	* Text Underline using `<ins>`
-	  
-	  `++Underline Text++` => `<ins>Underline Text</ins>`
-	  
-	* Dimmed Text (Text with grey background)
+* [Task List](https://help.github.com/articles/basic-writing-and-formatting-syntax/#task-lists)
+* Text Hightlight using `<mark>`
+  
+  `==Highlight Text==` => `<mark>Highlight Text</mark>`
+  
+* Text Underline using `<ins>`
+  
+  `++Underline Text++` => `<ins>Underline Text</ins>`
+  
+* Dimmed Text (Text with grey background)
 	
-	  `%%Dimmed Text%%`
+  `%%Dimmed Text%%`
 
-	* Radio Button List
-	  
-	  ```
-	  - ( ) Option 1
-	  - (X) Option 2 (selected)
-	  ```
+* Radio Button List
+  
+  ```
+  - ( ) Option 1
+  - (X) Option 2 (selected)
+  ```
+
+* Media block ([docs](https://github.com/rotorz/markdown-it-block-embed))
+
+  ```
+  @[youtube](lJIrF4YjHfQ)
+  @[powerpoint](https://onedrive.live.com/embed?cid=A5AF047C4CAD67AB&resid=A5AF047C4CAD67AB%212070&authkey=&em=2) // the embed url from powerpoint online
+  ```
+
 
 ### Use Components
 
