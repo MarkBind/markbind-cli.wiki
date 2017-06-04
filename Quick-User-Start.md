@@ -1,10 +1,10 @@
 ## Requirement
 We expect users to have basic knowledge of the following:
 
-	* Markdown
-	* HTML & CSS
-	* NPM (Node.js)
-	* Command-line Environment
+* Markdown
+* HTML & CSS
+* NPM (Node.js)
+* Command-line Environment
 
 ## Installation
 
