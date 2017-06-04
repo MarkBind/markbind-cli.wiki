@@ -4,5 +4,5 @@ MarkBind enhance markdown and html documents with extra features that allow you 
 
 MarkBind provide many useful markups (customized HTML tags) to help you create complex and interactive components with simple tags such as `<panel>` and `<popover>`. The reference for all supported customized elements could be found at [VueStrap modified by MarkBind](https://markbind.github.io/vue-strap/).
 
-For users, take a look at the [[quick start | Quick-Start]] guide to start building your website with `MarkBind`.
+For users, take a look at the [[quick start | Quick-Start]] guide to start building your website with *MarkBind*.
 
