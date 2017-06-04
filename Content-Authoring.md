@@ -1,3 +1,26 @@
+### General writing guide.
+*MarkBind* allows you to mix HTML with Markdown code. Be sure to use new line to separate Markdown from HTML elements.
+e.g.
+
+Instead of 
+
+```
+<Panel>
+**Markdown** Content
+</Panel>
+```
+
+use:
+
+```
+<Panel>
+
+**Markdown** Content
+
+</Panel>
+```
+
+### Topics
 1. Supported Markdown Syntax
 
 	MarkBind support the standard Markdown syntax. Read the [guide](https://guides.github.com/features/mastering-markdown/).
