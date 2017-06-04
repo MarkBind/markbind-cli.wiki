@@ -1,5 +1,5 @@
 ## Requirement
-We expect contributors for *MarkBind* have the following knowledge:
+We expect contributors for *MarkBind* have the following knowledges:
 
 * JavaScript (ES6)
 * Node.js (LTS or higher)
