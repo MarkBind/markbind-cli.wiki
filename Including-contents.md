@@ -1,4 +1,4 @@
-1. Use `<include>` tag to include another markdown or HTML document into current context.
+1. #### Use `<include>` tag to include another markdown or HTML document into current context.
   
   ```
     <include src="path/to/file" />
@@ -21,7 +21,7 @@
     <include src="../index.html" />
   ```
 
-2. Wrap elements inside a `<div>` or `<seg> tag with an unique `id` if you wish to create a reusable content fragments inside a file (that could be included from other file).
+2. #### Wrap elements inside a `<div>` or `<seg> tag with an unique `id` if you wish to create a reusable content fragments inside a file (that could be included from other file).
 
   ```
      <seg id="segment1">
@@ -36,3 +36,18 @@
   ```
     <include src="path/to/file#segment1"/>
   ```
+
+3. #### Direct reference to a MarkBind-driven project without changing the relative path is supported.
+
+Suppose you have a site, A, developed with MarkBind. Now, you want to include some pages from it in another site B.
+
+MarkBind allows you to directly clone site A inside a folder in site B (ensure the `site.json` existed for site A), and include the pages you want without change anything in site A's files. This is achieved through dynamically base url calculation.
+
+For example, now your site structure is:
+```
+B/
+  A/
+    other.md
+    site.json
+  some.md (it include a file in site A, <include src="./A/other.md">)
+```
