@@ -42,6 +42,9 @@ After running `init`, two files will be created for you: `index.md` and `site.js
 
 You may refer to the [[site configuration doc | Site-Configuration]] for more details about how you can configure the `site.json`.
 
+### Authoring your contents.
+Read more about content authoring [[here|Content-Authoring]].
+
 ### Preview and serve your site using:
 After authoring your contents, you can run
 
