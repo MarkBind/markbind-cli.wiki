@@ -94,6 +94,35 @@ You can find more information at the [VueStrap repo](https://github.com/MarkBind
 
 4. Now you can start making changes.
 
+### Using ESLint
+
+Our projects follow a [coding standard](https://github.com/oss-generic/process/blob/master/docs/CodingStandards.adoc). Using a linter will help check and fix some of the code style errors in your code. It will save time for both you and your code reviewer. The linting tool we use is [ESLint](https://eslint.org/).
+
+#### Installation
+Install developer dependencies (ESLint, related plugins) in your cloned markbind and markbind-cli repositories.
+```
+$ npm install --only=dev
+```
+#### Lint your code
+
+Before making a commit/pull request, we highly recommend to lint your code.
+
+To lint a specific file, go to the root directory of the cloned repo and run
+```
+$ ./node_modules/.bin/eslint path/to/specificfile.js
+```
+To lint all files, run
+```
+$ ./node_modules/.bin/eslint .
+```
+
+You can add the `--fix` flag to correct any fixable style errors.
+```
+$ ./node_modules/.bin/eslint . --fix
+```
+
+#### Integration with Editors
+ESLint has [integrations with popular editors](https://eslint.org/docs/user-guide/integrations). They offer features such as fix errors on save which will make developement more convenient.
 
 ### Publishing a new version
 
