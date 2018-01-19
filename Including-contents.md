@@ -21,7 +21,7 @@
     <include src="../index.html" />
   ```
 
-2. #### Wrap elements inside a `<div>` or `<seg> tag with an unique `id` if you wish to create a reusable content fragments inside a file (that could be included from other file).
+2. #### Wrap elements inside a `<div>` or `<seg>` tag with an unique `id` if you wish to create a reusable content fragment inside a file (that could be included from other file).
 
   ```
      <seg id="segment1">
