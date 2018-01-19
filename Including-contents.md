@@ -23,6 +23,8 @@
 
 2. #### Wrap elements inside a `<div>` or `<seg>` tag with an unique `id` if you wish to create a reusable content fragment inside a file (that could be included from other file).
 
+   &#9888; The `id` cannot be exactly the same as a preceding heading, as `id` attributes will be added to headings for creating anchors.
+
   ```
      <seg id="segment1">
         Content of segment 1
