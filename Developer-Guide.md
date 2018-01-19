@@ -22,12 +22,12 @@ Use JS ES6 features if possible for better performance. e.g. Promise instead of 
 
   Stack used: *Node.js*
 
-* [MarkBind command-line interface](https://github.com/MarkBind/markbind-cli): the CLI application that accpets commands from users and use core library to parse and generate web pages.
+* [MarkBind command-line interface](https://github.com/MarkBind/markbind-cli): the CLI application that accepts commands from users and use core library to parse and generate web pages.
 
   Stack used: *Node.js*
-  
+
 * [VueStrap library (forked version modified for MarkBind)](https://github.com/MarkBind/vue-strap): the UI components library used in *MarkBind* project. Users could use it in their contents to create complex and interactive structure.
-   
+
   Stack used: *Vue.js*
 
 ### MarkBind Core Library
@@ -35,9 +35,9 @@ The core library parse the given markdown file, process all the content include,
 
 All the core logic resides inside the `lib/parser.js` file. It exposed two important APIs: **include** and **render**.
 
-*Include* and *render* will first parse the given file as a DOM tree, then recursively visit every node to check if it needs special handling. 
+*Include* and *render* will first parse the given file as a DOM tree, then recursively visit every node to check if it needs special handling.
 
-In include stage, it will check if the node will include new contents (for example, if it is an "include" tag (`<include>`), then load the file/content to be included into the current working context. For the new content included, the include step will be run through recursively untill all the content to be included are resolved and loaded.
+In include stage, it will check if the node will include new contents (for example, if it is an "include" tag (`<include>`), then load the file/content to be included into the current working context. For the new content included, the include step will be run through recursively until all the content to be included are resolved and loaded.
 
 Render is similar process to include, but it will render the content recursively to ensure all markdown are converted to HTML.
 
@@ -62,7 +62,7 @@ The auto deployment library used is [gh-pages](https://github.com/tschaub/gh-pag
 
 ### VueStrap
 
-The VueStrap library is [Bootstrap](getbootstrap.com/components/) components rewriting in [Vue.js](vuejs.org). We forked it from the original repo, and changed it based on our needs for educational websites. 
+The VueStrap library is [Bootstrap](getbootstrap.com/components/) components rewriting in [Vue.js](vuejs.org). We forked it from the original repo, and changed it based on our needs for educational websites.
 
 You can find more information at the [VueStrap repo](https://github.com/MarkBind/vue-strap).
 
@@ -70,8 +70,8 @@ You can find more information at the [VueStrap repo](https://github.com/MarkBind
 
 ### Development
 
-1. Fork and clone the repo. 
-   
+1. Fork and clone the repo.
+
    We recommend that during your local development, clone both core library and the CLI repo to your system. And change the `require` statement for the core library in CLI to your local core library path.
 
    For example, in `index.js` of `markbind-cli`, change `const MarkBind = require('markbind');` to `const MarkBind = require('../path/to/markbind');`. In this way, your changes to the core library will be reflected in your CLI program immediately.

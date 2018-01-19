@@ -11,7 +11,7 @@ Save the result to `test_out.md`. (using UNIX redirect output)
 $ markbind include example/test.md > test_out.md
 ```
 
-Save the result to `test_out.md`. (Using `--ouput` option)
+Save the result to `test_out.md`. (Using `--output` option)
 ```
 $ markbind include example/test.md -o test_out.md
 ```
