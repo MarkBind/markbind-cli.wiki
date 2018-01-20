@@ -15,7 +15,7 @@ We recommend you to use WebStorm for better development experience.
 
 Use JS ES6 features if possible for better performance. e.g. Promise instead of callback.
 
-## Project Strcutre
+## Project Structure
 *MarkBind* project consists of three repos:
 
 * [MarkBind core library](https://github.com/MarkBind/markbind): the library that resolves the content include path, and the rendering of markdown contents.
