@@ -8,7 +8,10 @@ We expect users to have basic knowledge of the following:
 
 ## Installation
 
-`MarkBind` could be installed using NPM. We recommend users to use a Node.js with version 6.5 or higher.
+`MarkBind` can be installed using NPM.
+
+[v1.4.3](https://github.com/MarkBind/markbind-cli/releases/tag/v1.4.3) and above: Node.js with version 8.0 or higher is required.  
+v1.4.2: We recommend users to use Node.js with version 6.5 or higher.
 
 You can run:
 
