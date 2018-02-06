@@ -9,7 +9,7 @@ We expect contributors for *MarkBind* have the following knowledges:
 
 ## Environment
 
-The *MarkBind* project should be developed with Node.js v6.5 or higher.
+The *MarkBind* project should be developed with Node.js version 8.0 or higher.
 
 We recommend you to use WebStorm for better development experience.
 
