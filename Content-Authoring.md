@@ -19,9 +19,9 @@ MarkBind support the standard Markdown syntax. Read the [guide](https://guides.g
 	
 In addition, it supports:
 	
-* [Tables](https://help.github.com/articles/organizing-information-with-tables/)(GFM)
-* [Strikethrough](https://help.github.com/articles/basic-writing-and-formatting-syntax/#styling-text)(GFM)
-* [Emoji](https://www.webpagefx.com/tools/emoji-cheat-sheet/) shortcut is supported.
+* [Tables](https://help.github.com/articles/organizing-information-with-tables/) (GFM)
+* [Strikethrough](https://help.github.com/articles/basic-writing-and-formatting-syntax/#styling-text) (GFM)
+* [Emoji](https://www.webpagefx.com/tools/emoji-cheat-sheet/) shortcut.
   
   `:EMOJICODE:`. For example, `:smile:` will be rendered as :smile:.
 	
@@ -45,17 +45,33 @@ In addition, it supports:
   - (X) Option 2 (selected)
   ```
 
-* Media block ([docs](https://github.com/rotorz/markdown-it-block-embed))
-
+* Youtube video
   ```
   @[youtube](lJIrF4YjHfQ)
-  @[powerpoint](https://onedrive.live.com/embed?cid=A5AF047C4CAD67AB&resid=A5AF047C4CAD67AB%212070&authkey=&em=2) // the embed url from powerpoint online
+  @[youtube](http://www.youtube.com/watch?v=lJIrF4YjHfQ)
+  @[youtube](http://youtu.be/lJIrF4YjHfQ)
   ```
+
+* Powerpoint slide - provide the embed url from Powerpoint online
+  ```
+  @[powerpoint](https://onedrive.live.com/embed?cid=A5AF047C4CAD67AB&resid=A5AF047C4CAD67AB%212070&authkey=&em=2)
+  ```
+  or
+  ```
+  <div class="pull-right" v-closeable alt="Read lecture slides online">
+
+  <iframe src='https://onedrive.live.com/embed?cid=A5AF047C4CAD67AB&resid=A5AF047C4CAD67AB%212074&authkey=&em=2&wdAr=1.3333333333333333' width='350px' height='286px' frameborder='0'>This is an embedded <a target='_blank' href='https://office.com'>Microsoft Office</a> presentation, powered by <a target='_blank' href='https://office.com/webapps'>Office Online</a>.</iframe>
+
+  </div>
+  ```
+
+* More media blocks, embedding services and additional options can be found in [Markdown-it-block-embed docs](https://github.com/rotorz/markdown-it-block-embed)
+
 
 
 ### Use Components
 
-To use an component, just type the correspond markup in your file. For example, to create a Panel, you just need to write:
+To use a component, just type the corresponding markup in your file. For example, to create a Panel, you just need to write:
 	
 ```
 <panel header="Click to expand" type="seamless">
@@ -64,6 +80,19 @@ To use an component, just type the correspond markup in your file. For example, 
 ```
 	
 For a list of supported components, refer to the component [doc](https://markbind.github.io/vue-strap/).
+
+To make an element closeable, use `v-closeable`.
+
+e.g. 
+```
+<img src="schedule/textbook/images/img1.png" height="320px" v-closeable>
+```
+or
+```
+<div v-closeable>
+...
+</div>
+```
 
 ### Include Contents
 
