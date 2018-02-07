@@ -1,4 +1,6 @@
 ### General writing guide
+
+#### Mixing HTML with Markdown
 *MarkBind* allows you to mix HTML with Markdown content. To separate Markdown from HTML elements, enclose Markdown content with `<md>` tags.
 
 e.g.
@@ -8,6 +10,7 @@ e.g.
 </Panel>
 ```
 
+#### Specifying Path Reference
 Use `{{baseUrl}}` for absolute path reference of images and resource files so that the path could be handled correctly when deployed. The `{{baseUrl}}` is parsed from the project root (where `site.json` located).
 
 ### Supported Markdown Syntax
