@@ -17,21 +17,36 @@ The HTML output will be
   <span> # 1: <em>Markdown</em> content </span></div>
 </div>
 ```
-Note that we get the italic *Markdown* but not the header (the char # is rendered). Also, a new line is not added.
+Note that we get the italic *Markdown* but not the header (the char # is rendered). Also, a new line is not added as the content is enclosed within `<span>` tags.
 
-To separate Markdown block elements (e.g. headers) from HTML elements, enclose the Markdown content with `markdown` tags.
+To separate Markdown block elements (e.g. headers) from HTML elements, you may enclose the Markdown content with `<markdown>` tags.
+
+Example 1:
 ```
 <div>
   <markdown> # 1: *Markdown* Content </markdown>
 </div>
 ```
-The HTML output will be
+The HTML output will be:
 ```
 <div>
   <h1 id="1-markdown-content">1: <em>Markdown</em> content</h1>
 </div>
 ``` 
 In this case, we will get a `h1` header.
+
+Example 2:
+```
+<span>Hello this is your</span> <markdown> **Markdown Content**</markdown>
+```
+The HTML output will be:
+```
+<span>Hello this is your</span>
+<div>
+  <p><strong>Markdown Content</strong></p>
+</div>
+```
+In this case, we will get the `Markdown Content` text rendered in bold on a new line.
 
 #### Specifying Path Reference
 Use `{{baseUrl}}` for absolute path reference of images and resource files so that the path could be handled correctly when deployed. The `{{baseUrl}}` is parsed from the project root (where `site.json` located).
