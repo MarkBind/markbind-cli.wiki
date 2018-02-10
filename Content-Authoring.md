@@ -1,17 +1,41 @@
 ### General writing guide
 
 #### Mixing HTML with Markdown
-*MarkBind* allows you to mix HTML with Markdown content. To separate Markdown from HTML elements, enclose Markdown content with `<md>` tags.
+*MarkBind* allows you to mix HTML with Markdown content. 
+
+To separate inline Markdown from HTML elements, enclose inline Markdown content with `<md>` tags.
 
 e.g.
 ```
-<Panel>
-<md> **Markdown** Content </md>
-</Panel>
+<div>
+ <md> # 1: *Markdown* Content </md>
+</div>
 ```
+The HTML output will be 
+```
+<div>
+  <span> # 1: <em>Markdown</em> content </span></div>
+</div>
+```
+Note that we get the italic *Markdown* but not the header (the char # is rendered). Also, a new line is not added.
+
+To separate Markdown block elements (e.g. headers) from HTML elements, enclose the Markdown content with `markdown` tags.
+```
+<div>
+  <markdown> # 1: *Markdown* Content </markdown>
+</div>
+```
+The HTML output will be
+```
+<div>
+  <h1 id="1-markdown-content">1: <em>Markdown</em> content</h1>
+</div>
+``` 
+In this case, we will get a `h1` header.
 
 #### Specifying Path Reference
 Use `{{baseUrl}}` for absolute path reference of images and resource files so that the path could be handled correctly when deployed. The `{{baseUrl}}` is parsed from the project root (where `site.json` located).
+
 
 ### Supported Markdown Syntax
 
