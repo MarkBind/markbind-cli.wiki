@@ -106,7 +106,23 @@ In addition, it supports:
 
 * More media blocks, embedding services and additional options can be found in [Markdown-it-block-embed docs](https://github.com/rotorz/markdown-it-block-embed)
 
+### Use Searchbar
 
+To use the searchbar, add the following markup to your file.
+
+```
+<typeahead :data="searchData" placeholder="Search" :on-hit="searchCallback"></typeahead>
+```
+
+To use the searchbar within a navbar, add the following markup to your file. The searchbar can be positioned using the slot attribute for the list. The following markup adds a searchbar to the right side of the navbar with appropriate styling.
+
+```
+<li slot="right">
+  <form class="navbar-form">
+    <typeahead :data="searchData" placeholder="Search" :on-hit="searchCallback"></typeahead> 
+  </form>
+</li>
+```
 
 ### Use Components
 
