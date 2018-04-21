@@ -76,13 +76,9 @@ You can find more information at the [VueStrap repo](https://github.com/MarkBind
 
 ### Development
 
-1. Fork and clone the repo.
+1. Fork and clone the MarkBind repo.
 
-   We recommend that during your local development, clone both core library and the CLI repo to your system. And change the `require` statement for the core library in CLI to your local core library path.
-
-   For example, in `index.js` of `markbind-cli`, change `const MarkBind = require('markbind');` to `const MarkBind = require('../path/to/markbind');`. In this way, your changes to the core library will be reflected in your CLI program immediately.
-
-2. In the folder of your cloned repos, run
+2. In the folder of your cloned repo, run
 
 	```
 	$ npm install
@@ -96,7 +92,7 @@ You can find more information at the [VueStrap repo](https://github.com/MarkBind
 	$ npm link
 	```
 
-  to bind the local markbind CLI program to the cloned development version.
+  to bind the local MarkBind CLI program to the cloned development version.
 
 4. Now you can start making changes.
 
@@ -104,9 +100,9 @@ You can find more information at the [VueStrap repo](https://github.com/MarkBind
 
 Our test script does the following:
 
-1. Lints the code for any code and style errors using ESLint
-1. Builds a test site found in `test/test_site`
-1. Compares the HTML files generated with the HTML files in `test/test_site/expected`
+1. Lints the code for any code and style errors using ESLint.
+1. Builds the test site found in `test/test_site/`.
+1. Compares the HTML files generated with the HTML files in `test/test_site/expected/`.
 
 #### Running tests
 
@@ -122,30 +118,31 @@ For Windows users:
 $ npm run testwin
 ```
 
-#### Updating Tests
+#### Updating tests
 
-When adding new features, updating existing features or fixing bugs, we will have to update our expected site to reflect the changes.
+When adding new features, updating existing features or fixing bugs, you should update the expected site to reflect the changes.
 
 ##### Changes to existing features
 
-Simply update the expected HTML files in `test/test_site/expected` to reflect the changes.
+Simply update the expected HTML files in `test/test_site/expected/` to reflect the changes.
 
 ##### New features
 
-Add new site content into the `test/test_site` folder which accounts for the new feature. Ensure that the new content is included in the test site so that your feature will be tested when `markbind build` is run on the test site. Additionally, remember to update the expected HTML files in `test/test_site/expected`.
+Add new site content into the `test/test_site/` folder to demonstrate the new feature. Ensure that the new content is included in the test site so that your feature will be tested when `markbind build` is run on the test site. Remember to update the expected HTML files in `test/test_site/expected/`.
 
 ### Using ESLint
 
-Our projects follow a [coding standard](https://github.com/oss-generic/process/blob/master/docs/CodingStandards.adoc). Using a linter will help check and fix some of the code style errors in your code. It will save time for both you and your code reviewer. The linting tool we use is [ESLint](https://eslint.org/). Here is [gist](https://gist.github.com/nicholaschuayunzhi/bfe53dbb5f1a0f02d545d55956f9ab7e) with explanation the eslint rules chosen in markbind-cli.
+Our projects follow a [coding standard](https://github.com/oss-generic/process/blob/master/docs/CodingStandards.adoc). Using a linter will help check and fix some of the code style errors in your code. It will save time for both you and your code reviewer. The linting tool we use is [ESLint](https://eslint.org/). Here is a [gist](https://gist.github.com/nicholaschuayunzhi/bfe53dbb5f1a0f02d545d55956f9ab7e) with an explanation of the ESLint rules chosen in markbind-cli.
 
 #### Installation
+
 Install developer dependencies (ESLint, related plugins) in your cloned markbind and markbind-cli repositories.
 ```
 $ npm install --only=dev
 ```
 #### Lint your code
 
-Before making a commit/pull request, we highly recommend to lint your code.
+Before making a commit or pull request, you should lint your code.
 
 To lint a specific file, go to the root directory of the cloned repo and run
 ```
@@ -161,10 +158,13 @@ You can add the `--fix` flag to correct any fixable style errors.
 $ ./node_modules/.bin/eslint . --fix
 ```
 
-#### Integration with Editors
-ESLint has [integrations with popular editors](https://eslint.org/docs/user-guide/integrations). They offer features such as fix errors on save which will make developement more convenient.
+#### Integration with editors
+
+ESLint has [integrations with popular editors](https://eslint.org/docs/user-guide/integrations). They offer features such as "fix errors on save", which will make developement more convenient.
 
 ### Publishing a new version
+
+For core team members only.
 
 When you are ready to release a new version, run
 
@@ -172,7 +172,7 @@ When you are ready to release a new version, run
 $ npm version [<newversion>]
 ```
 
-to create a new version, where the `newversion` argument should be a valid semver string (one of patch, minor, major, prepatch, preminor, premajor, prerelease).
+to create a new version, where the `newversion` argument should be a valid semver string (one of: patch, minor, major, prepatch, preminor, premajor, prerelease).
 
 After that, run
 
@@ -180,6 +180,4 @@ After that, run
 $ npm publish
 ```
 
-to publish it to the NPM repository.
-
-**NOTICE**: when you made changes to markbind core library and wish to use them in the next release of CLI program, don't forget to update the new version of the core library in the `package.json` of the CLI project.
+to publish it to the npm repository.
