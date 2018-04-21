@@ -24,7 +24,7 @@ MarkBind project consists of two repos:
 
   * The command-line interface (CLI) application that accepts commands from users, and uses the core library to parse and generate web pages resides in the root.
 
-  * The core library that resolves the content include path, and the rendering of markdown contents resides in the `lib/markbind/` directory.
+  * The core library that resolves the content include path, and the rendering of Markdown contents resides in the `lib/markbind/` directory.
 
   Stack used: *Node.js*
 
@@ -36,7 +36,7 @@ MarkBind project consists of two repos:
 
 ### MarkBind Core Library
 
-The core library parses the given markdown file, processes all the content include, and renders all markdown code into HTML so that it could be displayed in a browser.
+The core library parses the given Markdown file, processes all the content include, and renders all Markdown into HTML so that it could be displayed in a browser.
 
 All the core logic resides inside the `lib/parser.js` file. It exposes two important APIs: **include** and **render**.
 
@@ -44,9 +44,9 @@ All the core logic resides inside the `lib/parser.js` file. It exposes two impor
 
 In the *Include* stage, it will check if the node will include new contents (for example, if it is an "include" tag (`<include />`), and then load the file/content to be included into the current working context. For the new content included, the *Include* step will be run recursively until all the content to be included are resolved and loaded.
 
-*Render* is a similar process to *Include*, but it will render the content recursively to ensure all markdown are converted to HTML.
+*Render* is a similar process to *Include*, but it will render the content recursively to ensure all Markdown are converted to HTML.
 
-MarkBind uses [markdown-it](https://github.com/markdown-it/markdown-it) to do the markdown parsing and rendering. There are also several customized markdown-it plugins used in MarkBind, which are located inside the `lib/markdown-it/` directory.
+MarkBind uses [markdown-it](https://github.com/markdown-it/markdown-it) to do the Markdown parsing and rendering. There are also several customized markdown-it plugins used in MarkBind, which are located inside the `lib/markdown-it/` directory.
 
 ### MarkBind CLI
 

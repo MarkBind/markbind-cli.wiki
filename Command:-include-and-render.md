@@ -48,6 +48,6 @@ Joff-tchoff-tchoffo-tchoffo-tchoff!
 
 </div>
 ```
-(**Notice:** you may notice the included contents are wrapped by `<div>` tag. As we support writing HTML in the markdown, and including HTML in a markdown file, this is to make sure the rendered result are consistent)
+(**Notice:** you may notice the included contents are wrapped by `<div>` tag. As we support writing HTML in the Markdown, and including HTML in a Markdown file, this is to make sure the rendered result are consistent)
 
 Now, you can render it with `$ markbind render index_out.md -o index.html`.
