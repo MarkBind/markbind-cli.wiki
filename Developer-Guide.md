@@ -109,11 +109,13 @@ Our test script does the following:
 To execute the tests, simply run:
 
 For Unix:
+
 ```
 $ npm run test
 ```
 
 For Windows users:
+
 ```
 $ npm run testwin
 ```
@@ -137,23 +139,29 @@ Our projects follow a [coding standard](https://github.com/oss-generic/process/b
 #### Installation
 
 Install developer dependencies (ESLint, related plugins) in your cloned markbind and markbind-cli repositories.
+
 ```
 $ npm install --only=dev
 ```
+
 #### Lint your code
 
 Before making a commit or pull request, you should lint your code.
 
 To lint a specific file, go to the root directory of the cloned repo and run
+
 ```
 $ ./node_modules/.bin/eslint path/to/specificfile.js
 ```
+
 To lint all files, run
+
 ```
 $ ./node_modules/.bin/eslint .
 ```
 
 You can add the `--fix` flag to correct any fixable style errors.
+
 ```
 $ ./node_modules/.bin/eslint . --fix
 ```
