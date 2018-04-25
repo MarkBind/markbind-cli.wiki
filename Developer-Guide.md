@@ -174,6 +174,8 @@ ESLint has [integrations with popular editors](https://eslint.org/docs/user-guid
 
 For core team members only.
 
+#### Publish to npm
+
 When you are ready to release a new version, run
 
 ```
@@ -189,3 +191,11 @@ $ npm publish
 ```
 
 to publish it to the npm repository.
+
+#### Deploy user guide
+
+The user guide needs to be deployed when a new version is released.
+
+```
+$ sh docs/deploy.sh
+```
