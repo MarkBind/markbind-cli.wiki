@@ -96,6 +96,17 @@ You can find more information at the [VueStrap repo](https://github.com/MarkBind
 
 4. Now you can start making changes.
 
+#### Troubleshooting
+
+**Q: When I build a MarkBind website, I get strange errors relating to HTML tags in .md/.mbd files. For example:**
+
+```
+TypeError: Cannot set property 'src' of null
+    at Page.collectFrontMatter (~\markbind\src\Page.js:399:26)
+```
+
+A: If your npm version is v6.0.0 or higher, there is a change in behaviour on how npm install dependencies (see https://github.com/MarkBind/markbind/issues/582). To resolve this issue, discard the changes made by npm in `package-lock.json`, and redo `npm install`.
+
 ### Testing
 
 Our test script does the following:
