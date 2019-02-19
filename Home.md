@@ -3,7 +3,7 @@ Welcome to the MarkBind wiki!
 MarkBind enhances Markdown and HTML documents with extra features that allow you to compose content-extensive website from document fragments at ease.
 
 MarkBind provides many useful markups (customized HTML tags) to help you create complex and interactive components with simple tags such as `<panel>` and `<popover>`.
-The reference for all supported customized elements can be found in the documentation for [Using Components](https://markbind.github.io/markbind/userGuide/usingComponents.html).
+The reference for all supported customized elements can be found in the documentation for [Using Components](https://markbind.github.io/userGuide/usingComponents.html).
 
-For users, take a look at the [Getting Started guide](https://markbind.github.io/markbind/userGuide/gettingStarted.html) to start building your website with MarkBind.
+For users, take a look at the [Getting Started guide](https://markbind.github.io/userGuide/gettingStarted.html) to start building your website with MarkBind.
 For contributors, take a look at the [[developer guide | Developer-Guide]] to start developing the MarkBind project.
