@@ -21,7 +21,9 @@
     
     `Add built-in support for light themes from bootswatch (#745)`
     
-    b. For non-trivial PRs, ensure that there is a sensible commit message accompanied by it. **Rationale:** So that future developers have an idea of what is going on for this PR without having to go back to the GitHub website. For example, for PR #745, the commit message is as follows:
+    b. For non-trivial PRs, ensure that there is a sensible commit message accompanied by it. **Rationale:** So that future developers have an idea of what is going on for this PR without having to go back to the GitHub website.
+
+Please follow the [commit message convention](https://oss-generic.github.io/process/docs/FormatsAndConventions.html#commit-message). For example, for PR #745, the commit message is as follows:
 
     ```
     To use any custom Bootstrap themes, authors must manually copy over the
