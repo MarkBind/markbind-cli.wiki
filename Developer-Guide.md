@@ -180,33 +180,3 @@ $ ./node_modules/.bin/eslint . --fix
 #### Integration with editors
 
 ESLint has [integrations with popular editors](https://eslint.org/docs/user-guide/integrations). They offer features such as "fix errors on save", which will make developement more convenient.
-
-### Publishing a new version
-
-For core team members only.
-
-#### Publish to npm
-
-When you are ready to release a new version, run
-
-```
-$ npm version [<newversion>]
-```
-
-to create a new version, where the `newversion` argument should be a valid semver string (one of: patch, minor, major, prepatch, preminor, premajor, prerelease).
-
-After that, run
-
-```
-$ npm publish
-```
-
-to publish it to the npm repository.
-
-#### Deploy user guide
-
-The user guide needs to be deployed when a new version is released.
-
-```
-$ sh docs/deploy.sh
-```
