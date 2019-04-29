@@ -1,3 +1,7 @@
+**Note:** The following pages are archived and may be outdated. Please visit https://markbind.org/devdocs/ for the latest version.
+
+***
+
 MarkBind provides `include` and `render` commands to allow you include the "included" fragments in a file and render the file into a HTML document.
 
 ## Usage
