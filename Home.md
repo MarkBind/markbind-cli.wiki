@@ -1,3 +1,7 @@
+**Note:** The following pages are archived and may be outdated. Please visit https://markbind.org/devdocs/ for the latest version.
+
+***
+
 Welcome to the MarkBind wiki!
 
 MarkBind enhances Markdown and HTML documents with extra features that allow you to compose content-extensive website from document fragments at ease.
