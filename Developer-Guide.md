@@ -1,3 +1,7 @@
+**Note:** The following pages are archived and may be outdated. Please visit https://markbind.org/devdocs/ for the latest version.
+
+***
+
 ## Requirement
 
 We expect contributors for MarkBind to have basic knowledge of the following:
