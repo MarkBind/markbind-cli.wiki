@@ -1,3 +1,7 @@
+**Note:** The following pages are archived and may be outdated. Please visit https://markbind.org/devdocs/ for the latest version.
+
+***
+
 # PR Merging Workflow
 
 ## Approval
